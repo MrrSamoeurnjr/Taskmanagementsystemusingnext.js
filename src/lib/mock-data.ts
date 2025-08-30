@@ -1,0 +1,70 @@
+import type { Project, Task } from "./types"
+
+export const mockProjects: Project[] = [
+  {
+    id: "1",
+    name: "Website Redesign",
+    description: "Complete overhaul of company website with modern design and improved UX",
+    color: "bg-blue-500",
+    createdAt: new Date("2024-01-15"),
+    updatedAt: new Date("2024-01-20"),
+    ownerId: "1",
+    taskCount: 12,
+    completedTasks: 8,
+  },
+  {
+    id: "2",
+    name: "Mobile App Development",
+    description: "Build native mobile app for iOS and Android platforms",
+    color: "bg-green-500",
+    createdAt: new Date("2024-01-10"),
+    updatedAt: new Date("2024-01-18"),
+    ownerId: "1",
+    taskCount: 18,
+    completedTasks: 5,
+  },
+  {
+    id: "3",
+    name: "Marketing Campaign",
+    description: "Q1 marketing campaign for product launch",
+    color: "bg-purple-500",
+    createdAt: new Date("2024-01-05"),
+    updatedAt: new Date("2024-01-22"),
+    ownerId: "1",
+    taskCount: 8,
+    completedTasks: 8,
+  },
+]
+
+export const mockTasks: Task[] = [
+  {
+    id: "1",
+    title: "Design homepage mockup",
+    description: "Create wireframes and high-fidelity mockups for the new homepage",
+    status: "completed",
+    priority: "high",
+    projectId: "1",
+    createdAt: new Date("2024-01-15"),
+    updatedAt: new Date("2024-01-16"),
+  },
+  {
+    id: "2",
+    title: "Implement responsive navigation",
+    description: "Build mobile-first navigation component",
+    status: "in-progress",
+    priority: "medium",
+    projectId: "1",
+    createdAt: new Date("2024-01-16"),
+    updatedAt: new Date("2024-01-20"),
+  },
+  {
+    id: "3",
+    title: "Set up development environment",
+    description: "Configure React Native development environment",
+    status: "completed",
+    priority: "high",
+    projectId: "2",
+    createdAt: new Date("2024-01-10"),
+    updatedAt: new Date("2024-01-11"),
+  },
+]
